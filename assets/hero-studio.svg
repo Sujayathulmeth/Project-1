@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900">
+<defs>
+ <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E9E1D5"/><stop offset="1" stop-color="#CFC3B2"/></linearGradient>
+ <linearGradient id="plinth" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#D6CABB"/><stop offset="1" stop-color="#B5A895"/></linearGradient>
+ <linearGradient id="bottle" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#696862"/><stop offset=".2" stop-color="#D9D2C6"/><stop offset=".55" stop-color="#F0EADF"/><stop offset=".85" stop-color="#B6AEA1"/><stop offset="1" stop-color="#77746D"/></linearGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#806C52"/><stop offset=".35" stop-color="#E2D0B4"/><stop offset=".7" stop-color="#A38D6C"/><stop offset="1" stop-color="#6D5C48"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="23"/></filter>
+</defs>
+<rect width="1000" height="900" fill="url(#wall)"/>
+<circle cx="700" cy="250" r="225" fill="#F7F1E8" opacity=".42"/>
+<path d="M0 690 Q500 620 1000 690 V900 H0Z" fill="#C6B9A8" opacity=".5"/>
+<ellipse cx="550" cy="744" rx="255" ry="44" fill="#756B5D" opacity=".2" filter="url(#blur)"/>
+<!-- architectural plinths -->
+<path d="M130 612 H800 V770 H130Z" fill="url(#plinth)"/>
+<path d="M130 612 L250 560 H920 L800 612Z" fill="#E6DCCD"/>
+<path d="M800 612 L920 560 V720 L800 770Z" fill="#A99B89"/>
+<path d="M250 560 H920" stroke="#F8F2E8" stroke-opacity=".55" stroke-width="2"/>
+<!-- bottle shadow -->
+<ellipse cx="560" cy="625" rx="132" ry="25" fill="#5C554B" opacity=".24" filter="url(#blur)"/>
+<!-- cap and loop -->
+<rect x="493" y="125" width="116" height="92" rx="17" fill="url(#metal)"/>
+<path d="M504 144 H598 M504 159 H598 M504 174 H598" stroke="#F4E8D6" stroke-opacity=".4" stroke-width="2"/>
+<path d="M600 145 Q653 132 657 174 Q659 204 612 212" fill="none" stroke="#9D8767" stroke-width="12" stroke-linecap="round"/>
+<path d="M604 146 Q646 139 650 173 Q652 193 618 203" fill="none" stroke="#E3D3B9" stroke-width="3"/>
+<rect x="502" y="207" width="98" height="42" rx="9" fill="url(#metal)"/>
+<!-- bottle body -->
+<path d="M474 245 Q474 225 495 225 H607 Q628 225 628 245 L644 590 Q646 634 604 642 H498 Q456 634 458 590Z" fill="url(#bottle)" stroke="#8C8377" stroke-width="2"/>
+<path d="M482 265 Q482 245 499 245 H519 L532 615 H503 Q475 615 474 586Z" fill="#fff" opacity=".16"/>
+<path d="M611 247 H607 L623 603 Q625 622 608 627 H594Z" fill="#66625B" opacity=".16"/>
+<path d="M480 270 Q550 286 628 270" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
+<path d="M488 283 Q493 435 498 588" fill="none" stroke="#fff" stroke-opacity=".32" stroke-width="11"/>
+<text x="552" y="430" text-anchor="middle" font-family="Georgia,serif" font-size="23" letter-spacing="5" fill="#5E594F">VELORA</text>
+<text x="552" y="458" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" letter-spacing="3" fill="#746C60">FORM 01</text>
+<path d="M520 478 H584" stroke="#756C5F" stroke-opacity=".45"/>
+<text x="552" y="501" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" letter-spacing="2" fill="#746C60">750 ML</text>
+<!-- soft plant-like shadow, abstract only -->
+<path d="M850 130 Q790 210 840 300 M850 130 Q910 195 880 270 M850 130 Q800 155 775 220" fill="none" stroke="#A89B87" stroke-opacity=".28" stroke-width="8" stroke-linecap="round"/>
+<text x="500" y="840" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" letter-spacing="5" fill="#817665">OBJECTS FOR EVERYDAY LIVING</text>
+</svg>

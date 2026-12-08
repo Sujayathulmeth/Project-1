@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 800">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#E7DFD3"/><stop offset="1" stop-color="#CFC3B3"/></linearGradient><linearGradient id="box" x2="1" y2="1"><stop stop-color="#3A3935"/><stop offset="1" stop-color="#171816"/></linearGradient><linearGradient id="foil"><stop stop-color="#8E7657"/><stop offset=".5" stop-color="#E0CBAA"/><stop offset="1" stop-color="#9D8666"/></linearGradient></defs>
+<rect width="700" height="800" fill="url(#bg)"/><circle cx="520" cy="180" r="170" fill="#F9F4EB" opacity=".45"/>
+<path d="M80 635 H640 V800 H80Z" fill="#B8AB9A" opacity=".55"/>
+<ellipse cx="365" cy="655" rx="245" ry="35" fill="#5F574C" opacity=".18"/>
+<path d="M170 210 L460 145 L610 230 L315 300Z" fill="#56534D"/>
+<path d="M170 210 L315 300 V650 L170 560Z" fill="#242522"/>
+<path d="M315 300 L610 230 V585 L315 650Z" fill="url(#box)"/>
+<path d="M170 210 L460 145 L610 230 L315 300Z" fill="#4B4943"/>
+<path d="M315 300 L610 230" stroke="#8B8479" stroke-opacity=".4"/>
+<path d="M360 390 H560" stroke="url(#foil)" stroke-width="2"/>
+<text x="460" y="440" text-anchor="middle" font-family="Georgia,serif" font-size="31" letter-spacing="5" fill="url(#foil)">VELORA</text>
+<text x="460" y="469" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" letter-spacing="3" fill="#C9B89D">FORM 01 / OBJECT SERIES</text>
+<path d="M360 495 H560" stroke="url(#foil)" stroke-width="1" opacity=".7"/>
+<text x="460" y="525" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" letter-spacing="2" fill="#C7B99F">A QUIETER KIND OF EVERYDAY</text>
+</svg>

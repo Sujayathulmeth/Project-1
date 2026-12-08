@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#E8E1D6"/><stop offset="1" stop-color="#CFC4B5"/></linearGradient><linearGradient id="metal"><stop stop-color="#78644D"/><stop offset=".4" stop-color="#E4D1B3"/><stop offset=".7" stop-color="#B69D78"/><stop offset="1" stop-color="#76624C"/></linearGradient><linearGradient id="b"><stop stop-color="#8A857B"/><stop offset=".25" stop-color="#E2DACE"/><stop offset=".7" stop-color="#BFB6A8"/><stop offset="1" stop-color="#77736C"/></linearGradient></defs>
+<rect width="900" height="700" fill="url(#bg)"/><circle cx="720" cy="130" r="190" fill="#F8F4ED" opacity=".45"/>
+<path d="M-20 590 Q450 500 920 600 V720 H-20Z" fill="#BFB3A3" opacity=".5"/>
+<g transform="translate(90,-115) rotate(-9 390 380)">
+<rect x="285" y="90" width="235" height="180" rx="28" fill="url(#metal)"/>
+<path d="M305 120 H500 M305 145 H500 M305 170 H500 M305 195 H500" stroke="#F6EBDD" stroke-opacity=".45" stroke-width="3"/>
+<path d="M500 120 Q590 105 595 180 Q600 235 520 245" fill="none" stroke="#9B8566" stroke-width="18" stroke-linecap="round"/>
+<rect x="305" y="250" width="195" height="65" rx="12" fill="url(#metal)"/>
+<path d="M260 300 Q260 275 290 275 H515 Q545 275 545 305 L570 790 Q572 840 520 850 H285 Q233 840 235 790Z" fill="url(#b)" stroke="#958B7E" stroke-width="3"/>
+<path d="M280 315 H310 L335 825 H290 Q255 820 255 780Z" fill="#fff" opacity=".16"/>
+<path d="M280 340 Q400 360 530 340" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="4"/>
+<text x="390" y="560" text-anchor="middle" font-family="Georgia,serif" font-size="35" letter-spacing="8" fill="#615A50">VELORA</text>
+</g>
+<text x="450" y="655" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" letter-spacing="5" fill="#71685B">MATERIAL / FINISH / DETAIL</text></svg>
